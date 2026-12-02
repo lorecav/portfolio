@@ -86,7 +86,7 @@ window.PORTFOLIO = {
       problem: "Nutritionists could only suggest products informally. A new supplement line and e-commerce needed a reliable hand-off across three products, two audiences and 15 ways the journey can branch or fail.",
       role: "Sole product designer: consumer app and professional app end to end, plus the Akern Nutrition flow and part of the back-office inside Bodygram.",
       challenge: "Make a recommendation travel from a patient record to a patient’s phone and into an external shop, across accounts, devices, platforms and failure states.",
-      outcome: "Released on all surfaces. Post-launch metrics were not shared, so no measured results are claimed.",
+      outcome: "Released on all surfaces. No measured results are claimed; after release I read how nutritionists navigate the platform and proposed UX shortcuts.",
       dates: "About 1-2 months of continuous work",
       team: "Product manager (author of the use-case and API specification), development team, client stakeholders at Akern. I was the sole designer.",
       scope: "Consumer app, professional app, Bodygram flow, back-office, design system, English localisation",
@@ -238,7 +238,8 @@ window.PORTFOLIO = {
             ["Delivery", "All surfaces released: consumer app, professional app, Bodygram Akern Nutrition flow and back-office."],
             ["Operational", "Every error code in the specification maps to a dedicated screen; the 15 use cases are each represented as an end-to-end sequence."],
             ["Maintainability", "A token-based design system and components extracted from real screens; an English version of flows and system."],
-            ["Quantitative", "Not available. No post-launch metrics were shared with me. The CRM dashboard figures are fictional mockup data and are not results."]],
+            ["Post-launch reading", "After release I read how users navigate the platform in the nutritionist environment and proposed UX shortcuts to correct course. These are proposals: I do not know whether they were implemented."],
+            ["Quantitative", "No measured results are claimed. The CRM dashboard figures are fictional mockup data and are not results."]],
           after: "**Proposed metrics (not results):**\n\n- Invitation → activation rate, split by channel (email, WhatsApp, SMS) and entry (link, code, QR).\n- Recommendation → e-commerce click-through on “Go to cart”, and purchase conversion per recommendation.\n- Frequency of each error state (mismatch, expired, network) and iOS paste-permission acceptance, to spot where the chain breaks." },
 
         { heading: "Reflection: what I would do next",
