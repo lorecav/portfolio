@@ -7,7 +7,8 @@
       skip: "Skip to content", nMain: "Main", cases: "Case studies", about: "About", contact: "Contact", lang: "Language",
       viewCases: "View case studies", aboutMe: "About me", selected: "Selected case studies", allCases: n => `All case studies (${n})`,
       myRole: "My role.", read: "Read case study", how: "How I work", moreAbout: "Read more about me",
-      casesLead: "Each case study covers the problem, the decisions I made and why, and what changed. Evidence and limits are stated in every one.",
+      casesLead: "Each case study covers the problem, the decisions I made and why, and what changed. Evidence and limits are stated in every one. They cover my product design work at Hastega since 2024; earlier roles in web design and digital strategy are on the About page.",
+      glance: "At a glance", gProblem: "Problem", gDecisions: "Key decisions", gOutcome: "Outcome", gMetrics: "Why no metrics",
       experience: "Experience", skillsBg: "Skills and background", skills: "Skills and tools", education: "Education", certs: "Certifications", langs: "Languages", touch: "Get in touch",
       enlarge: "Enlarge certificate", verify: "Verify certification (opens in a new tab)", close: "Close", crumb: "Breadcrumb", onPage: "On this page", next: "Next case study", link: "Link", notice: "What to notice:", placeholder: "Image placeholder",
       facts: { product: "Product", industry: "Industry", timeline: "Timeline", role: "My role", team: "Team", scope: "Scope", tools: "Tools and methods" },
@@ -159,6 +160,7 @@
     main.innerHTML = `<div class="wrap"><nav class="crumb" aria-label="${l.crumb}"><a href="${U.cases}">${l.cases}</a><span aria-hidden="true">/</span><span aria-current="page">${t(p.title)}</span></nav>
       <header class="cs-head"><h1>${t(p.title)}</h1><p class="lead">${t(p.summary)}</p>
       <dl class="facts">${facts.filter(x => x[1]).map(x => `<div><dt>${x[0]}</dt><dd>${t(x[1])}</dd></div>`).join("")}${(p.links || []).map(k => `<div><dt>${l.link}</dt><dd><a href="${esc(k.url)}" target="_blank" rel="noopener">${esc(k.label)}</a></dd></div>`).join("")}</dl></header>
+      ${glance(p)}
       ${p.hideCoverOnPage ? "" : fig({ src: p.cover, alt: p.coverAlt || p.title })}
       <div class="cs"><aside class="toc" aria-label="${l.onPage}"><div class="tocw"><p class="toct">${l.onPage}</p>${toc}</div><details class="tocn"><summary>${l.onPage}</summary>${toc}</details></aside>
         <div class="cs-main">${p.sections.map(sec).join("")}</div></div>
@@ -168,6 +170,14 @@
       const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.dataset.toc === e.target.id)); }), { rootMargin: "-15% 0px -75% 0px" });
       main.querySelectorAll(".cs-sec").forEach(s => io.observe(s));
     }
+  }
+  function glance(p) {
+    const l = L(), g = p.glance;
+    if (!g) return "";
+    const rows = [[l.gProblem, t(p.problem)], [l.facts.role, t(p.role)],
+      [l.gDecisions, `<ul>${(g.decisions || []).map(d => `<li>${t(d)}</li>`).join("")}</ul>`],
+      [l.gOutcome, t(p.outcome)], [l.gMetrics, t(g.metrics)]].filter(r => r[1] && r[1] !== "<ul></ul>");
+    return `<section class="glance" aria-labelledby="h-gl"><h2 id="h-gl">${l.glance}</h2><dl>${rows.map(r => `<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join("")}</dl></section>`;
   }
   function nf(main) {
     const l = L();

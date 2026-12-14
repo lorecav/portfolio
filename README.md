@@ -36,3 +36,7 @@ Sostituisci `assets/cv.pdf` con il tuo file (stesso nome) oppure cambia `site.cv
 
 - Il sito è solo in inglese. La traduzione italiana è salvata a parte (`portfolio-extras/data.it.js`) e si può riattivare in futuro.
 - `404.html` usa `<base href="/portfolio/">`: se un giorno usi un dominio proprio alla radice, rimuovi quella riga.
+
+## Readable without JavaScript
+
+After editing `content/data.js`, run `node scripts/prerender.js`. It writes the rendered text into `index.html`, `work.html`, `about.html` and `project.html`, so link previews, filters and browsers without JavaScript see real content. In a normal browser `js/app.js` renders the page as before.

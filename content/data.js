@@ -22,7 +22,7 @@ window.PORTFOLIO = {
     location: "Lucca, Italy",
     headline: "Designing digital products that make complexity feel simple.",
     statement: "I turn complex user needs and business challenges into clear, intuitive, and scalable digital experiences.",
-    intro: "Product Designer with 3+ years of experience combining UX design, data analysis and a strong focus on accessibility. I turn user needs, behavioural data and complex information into clear, usable digital experiences, and work in Figma from early exploration to polished interfaces.",
+    intro: "Product Designer with 5+ years of work experience in digital, 2+ of them as a Product Designer UX/UI on B2B and consumer products. I combine UX design, data analysis and a strong focus on accessibility. I turn user needs, behavioural data and complex information into clear, usable digital experiences, and work in Figma from early exploration to polished interfaces.",
     portrait: "",
     links: [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/lorenzo-cavalieri259/" }
@@ -86,8 +86,12 @@ window.PORTFOLIO = {
       problem: "Nutritionists could only suggest products informally. A new supplement line and e-commerce needed a reliable hand-off across three products, two audiences and 15 ways the journey can branch or fail.",
       role: "Sole product designer: consumer app and professional app end to end, plus the Akern Nutrition flow and part of the back-office inside Bodygram.",
       challenge: "Make a recommendation travel from a patient record to a patient’s phone and into an external shop, across accounts, devices, platforms and failure states.",
-      outcome: "Released on all surfaces. No measured results are claimed; after release I read how nutritionists navigate the platform and proposed UX shortcuts.",
-      dates: "About 1-2 months of continuous work",
+      outcome: "Released on all surfaces. After release I read how nutritionists navigate the platform and proposed UX shortcuts.",
+      dates: "About 1-2 months, alongside 2-3 other client projects",
+      glance: {
+        decisions: ["The consumer Home is a list of recommendations grouped by nutritionist, not a shop.", "Every invitation is tied to an email, with a dedicated screen for each of the 15 ways the journey can branch or fail.", "Platform limits (iOS paste permission, legacy desktop UI) are designed around, not hidden."],
+        metrics: "No measured results are available. I would measure invitation-to-activation rate, recommendation-to-cart click-through and how often each error state occurs."
+      },
       team: "Product manager (author of the use-case and API specification), development team, client stakeholders at Akern. I was the sole designer.",
       scope: "Consumer app, professional app, Bodygram flow, back-office, design system, English localisation",
       tools: "Figma; Claude with the Figma connector (see the AI section)",
@@ -262,8 +266,12 @@ window.PORTFOLIO = {
       problem: "Unclear hierarchy and inconsistent UI, the result of incremental additions, and a map that became unreadable at real data density.",
       role: "Sole product designer in my team: information architecture, interaction and visual design, design-system rules and the mobile adaptation.",
       challenge: "Restructure an existing product within a fixed time and budget, without rebuilding it from scratch.",
-      outcome: "Released and formally approved by stakeholders; the client singled out the mobile experience for praise. No quantitative data is available.",
-      dates: "About 50 hours of design work, plus ongoing maintenance support after release",
+      outcome: "Released and formally approved by stakeholders; the client singled out the mobile experience for praise.",
+      dates: "A fixed budget of about 50 design hours, alongside 2-3 other client projects; maintenance support after release",
+      glance: {
+        decisions: ["A site-first information architecture with a stable shell, so users always know where they are.", "On the map, colour encodes the measured value and shape encodes status, so the two never compete.", "Design-system rules that keep meaning stable: status never shares a colour with actions."],
+        metrics: "No usage analytics or user tests were collected. I would measure time from sign-in to a substation’s status, time to acknowledge an alarm and the share of sessions on mobile."
+      },
       team: "Sole designer in my team, working with a product manager and developers.",
       scope: "Desktop web app (sites, map, system status, substation analysis, CSV export, administration, sign-in), mobile adaptation, English localisation, palette rebrand",
       tools: "Figma; Claude with the Figma connector (see the AI section)",
@@ -399,8 +407,12 @@ window.PORTFOLIO = {
       problem: "Every number was there, but finding and reading it took effort: empty tables until you pressed “Apply filters”, unreadable true/false columns, and a single contract spread across four screens.",
       role: "Sole product designer: analysis, information architecture, UI design and design system.",
       challenge: "Rethink the information architecture and the interface of a daily-use tool without removing a single function.",
-      outcome: "Validated by the Service Supervisor, the main user and functional lead; release in progress. No usage data yet.",
-      dates: "November - December 2026",
+      outcome: "Validated by the Service Supervisor, the main user and functional lead, and shared by the other people who use Artemis; release in progress.",
+      dates: "November - December 2026, alongside 2-3 other projects",
+      glance: {
+        decisions: ["A Contracts hub: four screens merged into one list and one detail with tabs.", "Tables open on data with a default period; filters narrow it down instead of populating it.", "Figures explain themselves and sit next to the fix: the expected threshold on each bar, unreliable availability flagged, lost revenue with its cause and a Reconcile action."],
+        metrics: "The release is in progress, so there is no usage data yet. I will measure time to spot who is below threshold, people shown as available while logging unallocated hours, and lost revenue recovered each month."
+      },
       team: "Sole designer, working with the Service Supervisor (main user and functional lead) and Hastega’s internal development team.",
       scope: "Users, Projects, Availability, Service support and Settings sections plus sign-in: 32 high-fidelity screens and a small design system",
       tools: "Figma (components, variables, text styles, auto layout); alignment call transcript and notes; Claude with the Figma connector (see the AI section)",

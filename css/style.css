@@ -187,3 +187,13 @@ a.logo:hover{box-shadow:0 6px 20px rgba(0,0,0,.14);transform:translateY(-1px)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.prog{display:none}}
 @media print{.hdr,.btns,.toc{display:none}}
 #contact h2{text-wrap:balance}
+
+/* at a glance */
+.glance{margin:0 0 56px;padding:28px 32px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.glance h2{font-size:1.25rem;margin:0 0 8px}
+.glance dl{margin:0;display:grid}
+.glance dl>div{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:4px 24px;padding:12px 0;border-top:1px solid var(--line)}
+.glance dl>div:first-child{border-top:0}
+.glance dt{font-weight:600;font-size:.93rem}.glance dd{margin:0;max-width:70ch}
+.glance ul{margin:0;padding-left:1.1em}.glance li+li{margin-top:4px}
+@media(max-width:640px){.glance{padding:20px}.glance dl>div{grid-template-columns:minmax(0,1fr)}}
