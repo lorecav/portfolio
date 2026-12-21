@@ -22,7 +22,7 @@ window.PORTFOLIO = {
     location: "Lucca, Italy",
     headline: "Designing digital products that make complexity feel simple.",
     statement: "I turn complex user needs and business challenges into clear, intuitive, and scalable experiences.",
-    intro: "Over the past 4 years I've designed digital products, more than 2 of them focused on product design, with a lot of iteration after release. Along the way, a year as a digital strategist in a global advertising group taught me to make decisions starting from data on how users actually behave.",
+    intro: "I've spent 4 years designing digital products: 2 as a web designer for an enterprise software company, and more than 2 as a product designer on B2B and consumer products, with a lot of iteration after release. In between, a year as a digital strategist in a global advertising group taught me to make decisions starting from data on how users actually behave.",
     portrait: "",
     links: [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/lorenzo-cavalieri259/" }
